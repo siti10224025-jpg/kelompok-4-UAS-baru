@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A82A8">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <title>Ruang | Konseling Psikologi</title>
+</head>
+<body>
+  <div class="shell">
+    <main class="page">
+      <h1 class="judul">Ruang Konseling</h1>
+      <p class="hint" style="margin-top:-8px"><b>Aturan alokasi otomatis:</b> Anak 0-10 th, Remaja 11-27 th, Dewasa 28 th ke atas. Sistem memilih ruang aktif di kategori itu yang masih kosong pada jam yang dipesan.</p>
+      <form class="form-kartu" id="form" novalidate>
+        <h3 id="judulForm">Tambah Ruang</h3>
+        <input type="hidden" id="id">
+        <label class="field">Nama ruang<span><input id="nama" placeholder="Ruang Remaja 2"></span></label>
+        <label class="field">Untuk kategori usia<span><select id="kategori">
+          <option value="anak">Anak-anak (0-10 th)</option><option value="remaja">Remaja (11-27 th)</option><option value="dewasa">Dewasa (28 th ke atas)</option></select></span></label>
+        <label class="cek" style="margin:0 0 12px"><input type="checkbox" id="aktif" checked> <span>Aktif (bisa dipakai)</span></label>
+        <div class="aksi"><button class="btn-kecil ok" type="submit">Simpan</button><button class="btn-kecil" type="button" id="batal">Batal</button></div>
+      </form>
+      <div id="daftar"></div>
+    </main>
+  </div>
+  <script type="module">
+    import { boot } from '/js/app/boot.js'
+    boot({ protect: true, header: true, role: 'admin' })
+  </script>
+  <script type="module" src="/js/pages/admin-ruang.js"></script>
+</body>
+</html>

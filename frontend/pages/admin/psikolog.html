@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A82A8">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <title>Psikolog | Konseling Psikologi</title>
+</head>
+<body>
+  <div class="shell">
+    <main class="page">
+      <h1 class="judul">Psikolog &amp; Jadwal</h1>
+      <form class="form-kartu" id="form" novalidate>
+        <h3 id="judulForm">Tambah Psikolog</h3>
+        <input type="hidden" id="id">
+        <label class="field">Kategori usia yang ditangani<span><select id="kategori"><option value="anak">Anak (0-10 th)</option><option value="remaja">Remaja (11-27 th)</option><option value="dewasa">Dewasa (28 th ke atas)</option></select></span></label>
+        <p class="hint-kecil">Pasien tidak memilih psikolog: sistem otomatis memilih psikolog sesuai kategori usia pasien.</p>
+        <label class="field">Nama<span><input id="nama"></span></label>
+        <label class="field">Gelar<span><input id="gelar" placeholder="M.Psi"></span></label>
+        <label class="field">Spesialisasi<span><input id="spesialisasi"></span></label>
+        <label class="field" id="rowEmail">Email (untuk login)<span><input id="email" type="email"></span></label>
+        <div style="font-size:14px;font-weight:500">Hari praktik</div>
+        <div class="hari" id="hari"></div>
+        <label class="field">Jam mulai<span><input type="time" id="jamMulai" step="1800" value="08:00"></span></label>
+        <label class="field">Jam selesai<span><input type="time" id="jamSelesai" step="1800" value="15:00"></span></label>
+        <label class="cek" style="margin:0 0 12px"><input type="checkbox" id="aktif" checked> <span>Aktif (bisa dipesan pasien)</span></label>
+        <div class="aksi"><button class="btn-kecil ok" type="submit">Simpan</button><button class="btn-kecil" type="button" id="batal">Batal</button></div>
+      </form>
+      <div id="daftar"></div>
+    </main>
+  </div>
+  <script type="module">
+    import { boot } from '/js/app/boot.js'
+    boot({ protect: true, header: true, role: 'admin' })
+  </script>
+  <script type="module" src="/js/pages/admin-psikolog.js"></script>
+</body>
+</html>

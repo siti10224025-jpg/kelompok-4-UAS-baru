@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A82A8">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <title>Daftar Akun Baru | Konseling Psikologi</title>
+</head>
+<body>
+  <div class="shell">
+    <main class="page page--flush">
+      <div class="form-head"><img src="/img/logo.png" alt=""><div><h1>Daftar Akun Baru</h1><p>Buat akun untuk mulai perjalanan<br>kesehatan mental Anda</p></div></div>
+      <form class="form-body" id="form" novalidate>
+        <label class="field">Nama Lengkap<span data-i="user"><input id="nama" placeholder="Masukan Nama Lengkap"></span></label>
+        <label class="field">Email<span data-i="mail"><input id="email" type="email" placeholder="Masukan Email" autocomplete="email"></span></label>
+        <label class="field">No WhatsApp<span data-i="phone"><input id="wa" type="tel" inputmode="numeric" placeholder="Contoh: 081234567890" autocomplete="tel"></span></label>
+        <p class="hint-kecil">Nomor aktif ini dipakai untuk menerima invoice lewat WhatsApp.</p>
+        <label class="field">Password<span data-i="user"><input id="pw" type="password" placeholder="Buat Password"></span></label>
+        <label class="field">Konfirmasi Password<span data-i="home"><input id="pw2" type="password" placeholder="Ulangi Password"></span></label>
+        <label class="cek"><input type="checkbox" id="setuju"> <span>Saya setuju dengan <a href="#">Syarat &amp; ketentuan</a> dari kebijakan privasi</span></label>
+        <button class="btn" type="submit">Daftar</button>
+      </form>
+    </main>
+  </div>
+  <script type="module">
+    import { boot } from '/js/app/boot.js'
+    boot({ protect: false, header: false })
+  </script>
+  <script type="module" src="/js/pages/register.js"></script>
+</body>
+</html>

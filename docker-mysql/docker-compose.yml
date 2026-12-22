@@ -1,0 +1,39 @@
+# MySQL + phpMyAdmin untuk proyek Konseling Psikologi
+# Jalankan: docker compose up -d     (atau klik 1-nyalakan-mysql.bat)
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: konseling-mysql
+    restart: unless-stopped
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: konseling
+      TZ: Asia/Jakarta
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql                     # data tersimpan walau container dimatikan
+      - ./init:/docker-entrypoint-initdb.d:ro         # file .sql di sini dijalankan otomatis pada start pertama
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  phpmyadmin:                                          # opsional: untuk melihat isi database di browser
+    image: phpmyadmin:5
+    container_name: konseling-phpmyadmin
+    restart: unless-stopped
+    environment:
+      PMA_HOST: mysql
+      PMA_USER: root
+      PMA_PASSWORD: root
+    ports:
+      - "8080:80"
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  mysql_data:

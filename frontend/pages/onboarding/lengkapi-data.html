@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A82A8">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <title>Lengkapi Data Diri | Konseling Psikologi</title>
+</head>
+<body>
+  <div class="shell">
+    <main class="page page--flush">
+      <div class="form-head"><img src="/img/logo.png" alt=""><div><h1>Lengkapi Data Diri</h1><p>Mohon Lengkapi Data Di Bawah ini</p></div></div>
+      <form class="form-body" id="form" novalidate>
+        <label class="field">Nama Lengkap<span data-i="user"><input id="nama" placeholder="Masukan Nama Lengkap"></span></label>
+        <label class="field">Usia (tahun)<span data-i="cake"><input id="usia" type="number" min="0" max="120" placeholder="Masukan Usia"></span></label>
+        <p class="hint" id="kat">Ruang konseling ditentukan otomatis dari usia: <b>Anak 0-10 th</b>, <b>Remaja 11-27 th</b>, <b>Dewasa 28 th ke atas</b>. Bayi di bawah 1 tahun isi 0.</p>
+        <label class="field">Tempat &amp; Tanggal Lahir<span data-i="calendar"><input id="ttl" placeholder="Masukan Tempat &amp; Tangal Lahir"></span></label>
+        <label class="field">No WhatsApp/ Telepon<span data-i="phone"><input id="wa" type="tel" placeholder="Masukan Nomer WhatsApp"></span></label>
+        <p class="hint-kecil">Invoice dikirim admin ke nomor ini lewat WhatsApp. Pastikan nomornya aktif.</p>
+        <label class="field">NIK KK/KTP<span data-i="id"><input id="nik" inputmode="numeric" maxlength="16" placeholder="Masukan Nomer KTP"></span></label>
+        <label class="field">Alamat<span data-i="pin"><input id="alamat" placeholder="Masukan Alamat"></span></label>
+        <label class="field">Kota<span data-i="pin"><input id="kota" placeholder="Contoh: Tasikmalaya"></span></label>
+        <div style="height:16px"></div>
+        <button class="btn" type="submit">Simpan &amp; Lanjutkan</button>
+      </form>
+    </main>
+  </div>
+  <script type="module">
+    import { boot } from '/js/app/boot.js'
+    boot({ protect: true, header: false })
+  </script>
+  <script type="module" src="/js/pages/lengkapi.js"></script>
+</body>
+</html>

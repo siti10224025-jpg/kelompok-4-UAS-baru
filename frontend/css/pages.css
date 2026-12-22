@@ -1,0 +1,165 @@
+/* ===== Landing ===== */
+.landing { background: var(--biru); min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 32px; color: #fff; }
+.landing .logo { width: 128px; height: 128px; border-radius: 50%; background: var(--krem); margin-bottom: 14px; }
+.landing h1 { font-size: 18px; font-weight: 600; margin-bottom: 26px; }
+.landing .btn { width: 190px; margin-bottom: 14px; padding: 8px; border-radius: 6px; font-weight: 600; font-size: 16px; }
+
+/* ===== Login ===== */
+.login { min-height: 100dvh; background: linear-gradient(rgba(33,98,120,.82), rgba(33,98,120,.82)), url('/img/foto-konseling.jpg') center/cover; display: flex; flex-direction: column; align-items: center; padding: 120px 40px 40px; color: #fff; }
+.login .logo { width: 128px; height: 128px; border-radius: 50%; border: 5px solid #fff; background: var(--krem); margin-bottom: 40px; }
+.login input { width: 100%; padding: 11px 16px; border: 2px solid #ddd; border-radius: 8px; font-size: 14px; margin-bottom: 12px; }
+.login .lupa { align-self: flex-end; font-size: 13px; font-weight: 500; margin: -4px 0 14px; }
+.login .btn { margin-bottom: 14px; }
+.login .daftar { font-weight: 600; font-size: 14px; }
+
+/* ===== Header form (daftar / lengkapi data) ===== */
+.form-head { background: var(--biru); color: #fff; display: flex; align-items: center; gap: 12px; padding: 20px; }
+.form-head img { width: 64px; height: 64px; border-radius: 50%; }
+.form-head div { flex: 1; text-align: center; }
+.form-head h1 { font-size: 18px; font-weight: 500; }
+.form-head p { font-size: 12px; font-weight: 300; line-height: 1.4; }
+.form-body { padding: 36px 24px 40px; }
+
+/* ===== Beranda ===== */
+.hero { width: 100%; height: 300px; object-fit: cover; display: block; }
+.tentang { background: var(--biru); color: #fff; padding: 28px 24px; min-height: calc(100dvh - 84px - 300px); }
+.tentang h2 { font-size: 22px; font-weight: 500; margin-bottom: 16px; }
+.tentang p { text-align: center; font-size: 18px; line-height: 1.7; font-weight: 300; padding: 0 12px; }
+
+/* ===== Jadwal ===== */
+.jadwal h1 { text-align: center; font-size: 20px; font-weight: 500; margin: 6px 0 14px; }
+.tgl-row { display: flex; align-items: center; gap: 6px; }
+.tgl-row .panah { background: none; border: 0; font-size: 22px; }
+.tgl-row .pills { display: flex; flex: 1; }
+.date-pill { flex: 1; border: 1.5px solid #6b6b6b; background: #fff; padding: 8px 2px; text-align: center; font-size: 14px; line-height: 1.5; }
+.date-pill.active { background: var(--biru); color: #fff; border-color: var(--biru); }
+.sesi { margin: 14px 0 20px; height: 118px; border-radius: 4px; background: linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.18)), url('/img/foto-konseling.jpg') center/cover; color: #fff; display: grid; place-content: center; text-align: center; font-weight: 500; font-size: 14px; }
+.btn-garis { background: #fff; border: 1.5px solid #888; border-radius: 8px; padding: 10px 22px; font-size: 15px; font-weight: 500; }
+
+/* ===== Ringkasan ===== */
+.dok { display: flex; align-items: center; gap: 10px; }
+.dok .foto { width: 34px; height: 34px; border-radius: 50%; background: var(--biru); color: #fff; display: grid; place-content: center; font-size: 12px; }
+.dok b { font-size: 12px; display: block; }
+.dok small { font-size: 12px; }
+.rincian { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: 11px; }
+.rincian .garis { grid-column: 1 / -1; border-top: 1px solid #aaa; }
+.total-besar { color: var(--biru); font-size: 19px; font-weight: 500; text-align: right; }
+
+/* ===== Pembayaran ===== */
+.total-label { font-size: 13px; font-weight: 500; }
+.total-angka { color: var(--biru); font-size: 26px; font-weight: 500; margin-bottom: 18px; }
+.metode { border: 1px solid #ddd; border-radius: 8px; padding: 10px 14px; display: flex; align-items: center; gap: 12px; margin: 8px 0; background: #fffdfb; }
+.metode.pilih { border: 2px solid var(--biru); }
+.metode .bank { font-weight: 700; font-style: italic; color: #0b5bb5; font-size: 22px; }
+.metode .nama { flex: 1; font-size: 14px; }
+.metode input { width: 20px; height: 20px; accent-color: var(--biru); }
+.bank-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; }
+.bank-grid[hidden] { display: none; }
+.bank-grid button { background: #fffdfb; border: 1px solid #ddd; border-radius: 6px; padding: 10px; display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; }
+.bank-grid button.aktif { border: 2px solid var(--biru); }
+.toggle-bank { background: none; border: 0; display: block; margin: 0 auto; font-size: 14px; }
+.aman { display: flex; gap: 10px; align-items: center; background: #fdf8ee; border: 1px solid #f0e6cf; border-radius: 8px; padding: 12px; font-size: 13px; margin: 16px 0; }
+
+/* ===== Transfer ===== */
+.info-biru { border: 1px solid #cfdceb; border-radius: 8px; padding: 10px; font-size: 12px; color: #5d86b3; display: flex; gap: 8px; margin-bottom: 14px; }
+.rek { text-align: left; }
+.rek .bank { text-align: center; font-weight: 700; font-style: italic; color: #0b5bb5; font-size: 22px; margin-bottom: 8px; }
+.rek .no { font-size: 17px; letter-spacing: .5px; }
+.rek .salin { border: 1.5px solid var(--biru); background: #fff; color: var(--biru); border-radius: 6px; padding: 4px 10px; font-size: 12px; float: right; margin-top: -30px; }
+.dropzone { border: 1.5px solid #ddd; border-radius: 10px; padding: 22px; text-align: center; margin: 8px 0 20px; cursor: pointer; background: #fffdfb; }
+.dropzone b { color: var(--biru); font-size: 13px; }
+.dropzone small { display: block; color: #aaa; font-size: 11px; }
+.dropzone.ada { border-color: var(--biru); }
+
+/* ===== Konfirmasi ===== */
+.tabel { width: 100%; border-collapse: collapse; font-size: 11px; border: 1px solid #333; }
+.tabel th, .tabel td { padding: 4px 5px; text-align: left; border: 1px solid #333; }
+.tabel th { background: #eee; }
+
+/* ===== Invoice ===== */
+.inv { font-size: 10px; padding: 14px; }
+.inv .kotak { border: 1px solid #333; padding: 8px; margin-bottom: 8px; }
+.inv .kop { display: flex; justify-content: space-between; gap: 8px; }
+.inv .kop img { width: 38px; height: 38px; border-radius: 50%; }
+.inv .kop .kiri { display: flex; gap: 8px; align-items: center; }
+.inv .no { background: #fdeeee; padding: 6px 10px; text-align: right; border: 1px solid #333; }
+.inv .dua { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.inv h4 { font-size: 9px; border-bottom: 1px solid #333; margin-bottom: 4px; padding-bottom: 2px; }
+.inv dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 6px; }
+.inv table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.inv th { background: #000; color: #fff; padding: 4px; text-align: left; }
+.inv td { border: 1px solid #333; padding: 4px; }
+.inv .jml { background: #000; color: #fff; padding: 4px; text-align: right; font-weight: 600; }
+@media print { .app-header, .menu, .btn--bawah, .update-toast, .offline-banner { display: none !important; } body { background: #fff; } }
+
+/* ===== Pesanan ===== */
+.kosong { text-align: center; color: #888; margin-top: 60px; font-size: 14px; }
+
+/* ===== Tambahan: jadwal dari database ===== */
+.hint { font-size: 12px; color: #4a6b80; background: #eef5fa; border-radius: 8px; padding: 8px 10px; margin: -6px 0 14px; line-height: 1.5; }
+.hint b { color: var(--biru-tua); }
+.psi { border: 1px solid #dcdcdc; border-radius: 10px; padding: 12px; margin-bottom: 14px; background: #fffdfb; }
+.psi h3 { font-size: 14px; font-weight: 600; }
+.psi small { color: #666; font-size: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.chip { border: 1.5px solid var(--biru); background: #fff; color: var(--biru-tua); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 500; }
+.chip:hover { background: var(--biru); color: #fff; }
+.chip:disabled { border-color: #ccc; color: #aaa; background: #f3f3f3; text-decoration: line-through; cursor: not-allowed; }
+.legend { font-size: 11px; color: #777; margin: 4px 0 12px; }
+
+/* ===== Admin & psikolog ===== */
+.judul { text-align: center; font-size: 20px; font-weight: 500; margin: 4px 0 16px; }
+.stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+.stat { border-radius: 12px; padding: 14px; background: var(--biru); color: #fff; }
+.stat b { display: block; font-size: 28px; font-weight: 600; line-height: 1.1; }
+.stat span { font-size: 12px; }
+.stat.coklat { background: var(--coklat); }
+.stat.abu { background: #6b7c88; }
+.stack > * + * { margin-top: 10px; }
+.btn-kecil { border: 1.5px solid var(--biru); background: #fff; color: var(--biru-tua); border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 500; }
+.btn-kecil.ok { background: #1d8a4e; border-color: #1d8a4e; color: #fff; }
+.btn-kecil.bahaya { border-color: #b3261e; color: #b3261e; }
+.aksi { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.kv { display: grid; grid-template-columns: 92px 1fr; gap: 3px 8px; font-size: 12px; margin-top: 8px; }
+.kv dt { color: #777; }
+.kepala { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.kepala b { font-size: 13px; }
+.filter { width: 100%; padding: 9px 10px; border: 1.5px solid #8b8b8b; border-radius: 8px; font-size: 13px; margin-bottom: 14px; background: #fff; }
+.bukti { display: inline-block; margin-top: 8px; }
+.bukti img { width: 84px; height: 84px; object-fit: cover; border-radius: 8px; border: 1px solid #ccc; }
+.form-kartu { border: 1.5px solid var(--biru); border-radius: 12px; padding: 14px; margin-bottom: 18px; background: #f7fbfe; }
+.form-kartu h3 { font-size: 14px; margin-bottom: 10px; }
+.form-kartu .field { margin-bottom: 10px; }
+.form-kartu select, .form-kartu input[type=time] { border: 0; outline: 0; flex: 1; font-size: 13px; background: none; font-family: inherit; }
+.hari { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.hari label { border: 1.5px solid #8b8b8b; border-radius: 8px; padding: 5px 9px; font-size: 12px; display: flex; gap: 5px; align-items: center; background: #fff; }
+.cat { display: inline-block; font-size: 10px; padding: 2px 8px; border-radius: 99px; background: #e4eef6; color: var(--biru-tua); font-weight: 500; }
+.cat.anak { background: #fde9c9; color: #8a5200; }
+.cat.dewasa { background: #e6e0f5; color: #4b3a8c; }
+.peta-wrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px 6px; }
+.peta { border-collapse: collapse; font-size: 11px; min-width: 100%; }
+.peta th, .peta td { border: 1px solid #cfd6dc; padding: 6px; text-align: center; min-width: 70px; height: 52px; vertical-align: middle; }
+.peta th { background: #eef2f5; font-weight: 500; }
+.peta th.ruang, .peta td.ruang { position: sticky; left: 0; background: #fff; min-width: 96px; text-align: left; font-weight: 600; z-index: 1; }
+.peta td.isi { background: #d9ebf7; }
+.peta td.isi.ok { background: #d7f0e0; }
+.peta td.mati { background: #eee; color: #aaa; }
+.tgl-nav { display: flex; gap: 8px; margin-bottom: 12px; align-items: center; }
+.tgl-nav input { flex: 1; padding: 8px; border: 1.5px solid #8b8b8b; border-radius: 8px; font-size: 13px; font-family: inherit; }
+.tgl-nav button { border: 1.5px solid #8b8b8b; background: #fff; border-radius: 8px; padding: 6px 12px; font-size: 16px; }
+.catatan { font-size: 13px; color: #fff; background: rgba(0,0,0,.18); padding: 8px 12px; border-radius: 8px; margin: 0 0 12px; text-align: center; }
+
+.hint-kecil { font-size: 12px; color: #6b7280; margin: -4px 4px 8px; line-height: 1.4; }
+
+/* ===== Durasi, keluhan, hasil pemeriksaan ===== */
+.chip.aktif { background: var(--biru); color: #fff; }
+.keluhan { width: 100%; border: 1.5px solid #ddd; border-radius: 8px; padding: 8px; font: inherit; font-size: 13px; min-height: 70px; margin-top: 6px; resize: vertical; }
+.inv .tabel-skor td, .inv .tabel-skor th { text-align: center; }
+.inv .hasil-judul { text-align: center; font-size: 13px; font-weight: 700; margin: 10px 0 2px; }
+.inv .hasil-sub { text-align: center; font-size: 10px; margin-bottom: 6px; }
+.inv .ket { font-weight: 700; }
+.inv .catatan-hasil { border: 1px solid #333; padding: 6px; margin-top: 6px; white-space: pre-wrap; }
+.skor-grid { display: grid; grid-template-columns: 1fr 90px 130px; gap: 8px; align-items: center; margin-bottom: 8px; font-size: 13px; }
+.skor-grid select, .skor-grid input { border: 1.5px solid #ddd; border-radius: 8px; padding: 8px; font: inherit; font-size: 13px; width: 100%; background: #fff; }
+.field select { border: 0; outline: 0; flex: 1; font-size: 13px; background: none; }
+@media print { .btn--bawah, .app-header, .menu { display: none !important; } }

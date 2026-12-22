@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A82A8">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <title>Instruksi Transfer | Konseling Psikologi</title>
+</head>
+<body>
+  <div class="shell">
+    <main class="page">
+      <div class="info-biru" id="batas"></div>
+      <div class="card rek">
+        <div class="bank" id="bank">BCA</div>
+        <div style="font-size:13px">No Rekening</div>
+        <div class="no" id="no">1234 5678 9012</div><button class="salin" id="salin">Salin</button>
+        <div style="font-size:13px;margin-top:12px">Atas Nama</div>
+        <div style="border-bottom:1px solid #999;padding-bottom:4px;font-size:13px">Konseling Psikologi</div>
+        <div style="font-size:13px;margin-top:10px">Total Pembayaran</div>
+        <div style="color:var(--biru);font-size:17px;font-weight:500" id="total"></div>
+        <div class="aman" style="margin:10px 0 0;padding:8px;font-size:11px"><span>&#128274;</span><span>Transfer sesuai nominal di atas. Tidak perlu menambahkan kode unik.</span></div>
+      </div>
+      <div style="font-size:13px;font-weight:500">Upload Bukti Transfer</div>
+      <div id="dz"></div>
+      <button class="btn btn--bawah" id="kirim">Konfirmasi Pembayaran</button>
+    </main>
+  </div>
+  <script type="module">
+    import { boot } from '/js/app/boot.js'
+    boot({ protect: true, header: true })
+  </script>
+  <script type="module" src="/js/pages/transfer.js"></script>
+</body>
+</html>

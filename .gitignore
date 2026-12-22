@@ -1,3 +1,5 @@
 node_modules/
-.env
-public/uploads/*
+backend/.env
+backend/uploads/bukti-transfer/*
+!backend/uploads/bukti-transfer/.gitkeep
+.DS_Store

@@ -1,0 +1,46 @@
+/* ===== Header + menu ===== */
+.app-header { background: var(--biru); padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 20; }
+.app-header img { width: 56px; height: 56px; border-radius: 50%; display: block; }
+.hamburger { background: none; border: 0; width: 44px; height: 36px; display: grid; align-content: center; gap: 7px; }
+.hamburger i { display: block; height: 3px; background: #fff; border-radius: 2px; }
+.menu { position: absolute; top: 84px; left: 0; right: 0; bottom: 0; z-index: 15; background: linear-gradient(rgba(74,130,168,.35), rgba(74,130,168,.35)), url('/img/foto-konseling.jpg') center/cover; padding: 56px 36px; display: flex; flex-direction: column; gap: 14px; }
+.menu[hidden] { display: none; }
+.menu a { background: #fff; padding: 8px; border-radius: 8px; text-align: center; font-weight: 500; border: 2px solid transparent; }
+.menu a.aktif { border-color: var(--biru); }
+.menu { overflow-y: auto; }
+.menu .keluar { background: var(--coklat); color: #fff; border: 0; padding: 8px; border-radius: 8px; font-size: 14px; font-weight: 500; margin-top: 8px; }
+/* header admin (tanpa hamburger) */
+.header-aksi { display: flex; align-items: center; gap: 10px; }
+.header-kembali { color: #fff; font-size: 14px; font-weight: 500; padding: 8px 4px; }
+.header-keluar { background: var(--coklat); color: #fff; border: 0; padding: 8px 16px; border-radius: 8px; font-size: 14px; font-weight: 500; }
+
+/* ===== Tombol ===== */
+.btn { display: block; width: 100%; padding: 12px 16px; border: 2px solid var(--biru-tua); border-radius: 10px; background: var(--biru); color: #fff; font-size: 15px; font-weight: 500; text-align: center; }
+.btn--dark { background: var(--coklat); border-color: #8a6e6e; }
+.btn--bawah { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%); width: min(300px, calc(var(--lebar-hp) - 56px)); }
+
+/* ===== Input ===== */
+.field { display: block; margin-bottom: 14px; font-size: 14px; font-weight: 500; }
+.field > span { display: flex; align-items: center; gap: 10px; border: 1.5px solid #8b8b8b; border-radius: 8px; padding: 9px 10px; margin-top: 4px; background: #fff; font-weight: 400; }
+.field svg { width: 20px; height: 20px; flex: none; }
+.field input, .field textarea { border: 0; outline: 0; flex: 1; font-size: 13px; min-width: 0; background: none; }
+.field input::placeholder { color: #b3b3b3; }
+.cek { display: flex; gap: 8px; align-items: flex-start; font-size: 12px; margin: 4px 0 28px; }
+.cek a { color: var(--biru); }
+
+/* ===== Kartu ===== */
+.card { border: 1px solid #dcdcdc; border-radius: 10px; padding: 14px; margin-bottom: 16px; background: #fffdfb; font-size: 12px; }
+.baris { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.baris svg { width: 16px; height: 16px; flex: none; }
+
+/* ===== Status ===== */
+.badge { display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 11px; font-weight: 500; background: #fff3cd; color: #8a6d00; }
+.badge.ok { background: #d9f2e1; color: #14673a; }
+.badge.tolak { background: #fbdcdc; color: #9b1c1c; }
+
+/* ===== PWA ===== */
+.offline-banner { background: #b3261e; color: #fff; text-align: center; padding: 6px; font-size: 13px; }
+.update-toast { position: fixed; bottom: 16px; left: 16px; right: 16px; max-width: 400px; margin: 0 auto; background: var(--coklat); color: #fff; padding: 12px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; z-index: 50; }
+.update-toast button { padding: 6px 12px; border: 0; border-radius: 6px; }
+.install-btn { margin-top: 18px; padding: 10px; border-radius: 8px; border: 1px solid #fff; background: transparent; color: #fff; width: 100%; }
+.toast { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); background: var(--coklat); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 13px; z-index: 60; }
