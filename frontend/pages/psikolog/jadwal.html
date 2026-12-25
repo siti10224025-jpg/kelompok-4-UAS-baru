@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A82A8">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <title>Jadwal Konseling | Konseling Psikologi</title>
+</head>
+<body>
+  <div class="shell">
+    <main class="page">
+      <h1 class="judul">Jadwal Konseling</h1>
+      <p class="hint" style="margin-top:-8px">Pasien yang sudah lolos validasi sistem (jadwal &amp; ruang aman dari bentrok) muncul di sini.</p>
+      <div id="daftar"></div>
+    </main>
+  </div>
+  <script type="module">
+    import { boot } from '/js/app/boot.js'
+    boot({ protect: true, header: true, role: 'psikolog' })
+  </script>
+  <script type="module" src="/js/pages/psikolog-jadwal.js"></script>
+</body>
+</html>
