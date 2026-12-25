@@ -1,0 +1,102 @@
+SITI (KETUA) - Pondasi seluruh aplikasi: database Docker, server Express, login dengan 3 peran (admin, psikolog, pasien), tampilan mobile sesuai Figma, halaman login, registrasi, dan lengkapi data diri.
+
+Branch : main
+Pesan commit: feat: pondasi proyek (docker mysql, server, auth, layout mobile, login dan registrasi)
+
+LANGKAH (Siti (ketua))
+Paket ini dikerjakan paling awal. Anggota lain baru bisa commit setelah ini ada di GitHub.
+Repo sekarang sudah berisi proyek lengkap, jadi dikosongkan dulu supaya commit tiap anggota terlihat.
+
+CARA 1 (paling bersih): hapus repo lama di GitHub (Settings > Danger Zone > Delete), buat repo kosong
+dengan nama yang sama, lalu lanjut ke langkah 2 mulai dari "git init".
+CARA 2: kosongkan isi repo yang ada:
+     git clone ALAMAT-REPO
+     cd kelompok-4-UAS-baru
+     git rm -r -q .
+     git commit -m "kosongkan repo untuk pembagian commit per anggota"
+     git push
+   (file lama tetap ada di riwayat commit, tapi tidak ada di versi terbaru)
+
+1. Salin SEMUA isi folder "isi-untuk-commit" ke folder repo (di CARA 2: ke folder kelompok-4-UAS-baru hasil clone).
+2. Buka terminal di folder repo, lalu ketik satu per satu:
+     git add .
+     git status
+     git commit -m "feat: pondasi proyek (docker mysql, server, auth, layout mobile, login dan registrasi)"
+     git push
+   Untuk CARA 1 (repo baru kosong), ganti dengan:
+     git init
+     git add .
+     git commit -m "feat: pondasi proyek (docker mysql, server, auth, layout mobile, login dan registrasi)"
+     git branch -M main
+     git remote add origin ALAMAT-REPO-GITHUB
+     git push -u origin main
+3. Pastikan "git status" tidak menampilkan node_modules atau .env sebelum commit.
+4. Kabari teman-teman bahwa repo siap. Mereka commit satu per satu sesuai paketnya.
+
+YANG PERLU KAMU TAHU (kalau ditanya dosen)
+  - Kategori usia ditentukan dari usia pasien yang diisi di Lengkapi Data.
+  - Login memakai token JWT. Peran (admin/psikolog/pasien) menentukan menu yang tampil.
+  - Database MySQL berjalan lewat Docker (folder docker-mysql).
+
+DAFTAR FILE DALAM PAKET INI (61 file)
+  .gitignore
+  .vscode/settings.json
+  CARA-KERJA-TIM.md
+  README.md
+  backend/.env.example
+  backend/package-lock.json
+  backend/package.json
+  backend/src/app.js
+  backend/src/config/db.js
+  backend/src/middleware/auth.js
+  backend/src/routes/auth.js
+  backend/src/routes/pasien.js
+  backend/src/server.js
+  backend/src/services/format.js
+  backend/src/utils/http.js
+  backend/src/utils/waktu.js
+  backend/uploads/bukti-transfer/.gitkeep
+  docker-mysql/1-nyalakan-mysql.bat
+  docker-mysql/2-matikan-mysql.bat
+  docker-mysql/README.md
+  docker-mysql/docker-compose.yml
+  docker-mysql/init/konseling.sql
+  docker-mysql/reset-database.bat
+  frontend/css/base.css
+  frontend/css/components.css
+  frontend/css/pages.css
+  frontend/css/tokens.css
+  frontend/icons/apple-touch-icon.png
+  frontend/icons/icon-192.png
+  frontend/icons/icon-512.png
+  frontend/icons/maskable-512.png
+  frontend/img/foto-konseling.jpg
+  frontend/img/logo.png
+  frontend/index.html
+  frontend/js/app/boot.js
+  frontend/js/components/header.js
+  frontend/js/components/icons.js
+  frontend/js/components/install-prompt.js
+  frontend/js/components/offline-banner.js
+  frontend/js/components/update-toast.js
+  frontend/js/config.js
+  frontend/js/features/auth.js
+  frontend/js/features/pasien.js
+  frontend/js/pages/landing.js
+  frontend/js/pages/lengkapi.js
+  frontend/js/pages/login.js
+  frontend/js/pages/lupa.js
+  frontend/js/pages/noop.js
+  frontend/js/pages/register.js
+  frontend/js/services/api.js
+  frontend/js/utils/format.js
+  frontend/manifest.webmanifest
+  frontend/offline.html
+  frontend/pages/auth/login.html
+  frontend/pages/auth/lupa-password.html
+  frontend/pages/auth/register.html
+  frontend/pages/home/beranda.html
+  frontend/pages/onboarding/lengkapi-data.html
+  frontend/pages/packages/paket.html
+  frontend/sw.js
+  mulai-backend.bat
